@@ -1,5 +1,5 @@
 # console. shortcuts
-**Listed underneath, are all shortcuts for console outputs so far supported by Move.**
+Some console outputs are supported by Move. They are shorter thanks to the engine, since it turns writting them as simple as typing in one letter and brackets (as well as the message inside of the brackets, of course)!
 
 ### Shortcuts
 `cls();` = `console.clear();`
