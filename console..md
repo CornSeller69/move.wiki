@@ -3,10 +3,15 @@
 
 ### Shortcuts
 `cls();` = `console.clear();`
+
 `l();` = `console.log();`
+
 `i();` = `console.info();`
+
 `w();` = `console.warning();`
+
 `e();` = `console.error();`
+
 `d();` = `console.debug();`
 
 ### Functionality
