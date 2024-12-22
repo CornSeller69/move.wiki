@@ -3,6 +3,6 @@
 <h3>Here you can find every aspect of Move</h3>
 <h4>Here's the whole list of pages on this Wiki:</h4>
 
-* Link 1
-* Link 2
-* Link 3
+* [moveTarget();](https://github.com/CornSeller69/move/wiki/moveTarget();)
+* [geid(); and gec();](https://github.com/CornSeller69/move/wiki/geid();-and-gec();)
+* [console.](https://github.com/CornSeller69/move/wiki/console.)
